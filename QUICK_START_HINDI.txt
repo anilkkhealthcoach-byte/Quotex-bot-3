@@ -1,0 +1,15 @@
+QUPOTEX Vercel deploy quick start:
+
+1. Vercel me project upload karo.
+2. Settings -> Environment Variables me jao.
+3. Add karo:
+   TWELVEDATA_API_KEY = apni Twelve Data key
+4. Save karo.
+5. Redeploy karo.
+6. App open karke Free Plan Safe Mode ON rakho.
+
+Agar 500 error aaye:
+- Vercel latest deployment logs dekho.
+- Build Command: npm run build
+- Output Directory: dist
+- Env variable exactly TWELVEDATA_API_KEY hona chahiye.
